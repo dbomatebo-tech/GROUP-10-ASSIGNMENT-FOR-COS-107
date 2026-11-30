@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>group 10 web</title>
+</head>
+
+<footer>
+    <hr>
+    <h3>OUR WEBSITE</h3>
+    <p>Department of Cyber Security</p>
+    <p>Final Group Assignment</p>
+</footer>
+
+<body>
+
+    <header>
+        <h1>FINAL GROUP ASSIGNMENT</h1>
+        <h2>Department of Cyber Security</h2>
+    </header>
+
+<nav>
+    <h2>PAGE NAVIGATION</h2>
+
+    <a href="#members">Group Members</a> |
+    <a href="#audio-video">Audio & Video</a> |
+    <a href="#forms">HTML Forms</a> |
+    <a href="#semantic">Semantic Tags</a> |
+    <a href="#entities">HTML Entities</a>
+</nav>
+
+
+<section id="members">
+    <h2>GROUP MEMBERS</h2>
+
+    <table border="1">
+        <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric Number</th>
+            <th>Department</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Omolewo Oluwafemi</td>
+            <td>26/3256</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Lamberto Tochukwu Lambert</td>
+            <td>26/2043</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Benedict Ebenezer Nesta</td>
+            <td>26/2669</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Daniel Taminonimi Bomatebo</td>
+            <td>26/2454</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Olubando Abdul-Fareed Adetayo</td>
+            <td>26/2566</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Olajide Joshua Damilare</td>
+            <td>26/3246</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Alabi olakunle Hephzibah</td>
+            <td>26/3226</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Idima Godswill Morgan</td>
+            <td>26/3128</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Allanah Nathaniel Toluwalase</td>
+            <td>26/0434</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Sotonye Wealth Ejiro</td>
+            <td>26/0659</td>
+            <td>Cyber Security</td>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>Ajayi Jsohua Abimbola</td>
+            <td>26/2636</td>
+            <td>Cyber Security</td>
+        </tr>
+
+    </table>
+</section>
+
+<section id="audio-video">
+    <h2>Audio and Video</h2>
+
+    <h3>Audio</h3>
+    <audio controls>
+        <source src="WhatsApp Audio 2026-11-29 at 3.16.00 PM.mp4" type="audio/mp4">
+        Your browser does not support audio playback.
+    </audio>
+
+    <h3>Video</h3>
+    <video width="800" controls>
+        <source src="Family Guy-S6E5-1080P.mp4" type="video/mp4">
+        Your browser does not support video playback.
+    </video>
+</section>
+
+<section id="forms">
+    <h2>HTML FORMS</h2>
+
+    <p>
+        HTML forms are used to collect information
+        from users through different input fields.
+    </p>
+
+    <form>
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"><br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age"><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
+ 
+        <p>Hobbies:</p>
+        <input type="checkbox" id="reading" name="hobby" value="Reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="coding" name="hobby" value="Coding">
+        <label for="coding">Coding</label><br><br>
+
+        <label for="department">Department:</label><br>
+        <select id="department" name="department">
+            <option value="">Select Department</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Computer Engineering">Computer Engineering</option>
+        </select><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</section>
+
+
+<section id="semantic">
+    <h2>HTML SEMANTIC TAGS</h2>
+
+    <p>
+        Semantic tags are HTML elements that clearly describe
+        the meaning and purpose of their content to browsers
+        and developers.
+    </p>
+
+    <header>
+        <h3>Header Tag</h3>
+        <p>Defines the introductory section of a webpage.</p>
+    </header>
+
+    <nav>
+        <h3>Nav Tag</h3>
+        <p>Defines a section containing navigation links.</p>
+    </nav>
+
+    <main>
+        <h3>Main Tag</h3>
+        <p>Represents the main content of a webpage.</p>
+    </main>
+
+    <article>
+        <h3>Article Tag</h3>
+        <p>Defines independent and self-contained content.</p>
+    </article>
+
+    <section>
+        <h3>Section Tag</h3>
+        <p>Groups related content together.</p>
+    </section>
+
+    <aside>
+        <h3>Aside Tag</h3>
+        <p>Contains additional information related to the main content.</p>
+    </aside>
+
+    <footer>
+        <h3>Footer Tag</h3>
+        <p>Defines the bottom section of a webpage.</p>
+    </footer>
+
+</section>
+
+<section id="entities">
+    <h2>HTML ENTITIES</h2>
+
+    <p>
+        HTML entities are special codes used to display
+        reserved characters and symbols that may not be
+        easily typed directly in HTML.
+    </p>
+
+    <table border="1">
+        <tr>
+            <th>S/N</th>
+            <th>Entity Name</th>
+            <th>Entity Code</th>
+            <th>Displayed Symbol</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Less Than</td>
+            <td>&amp;lt;</td>
+            <td>&lt;</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Greater Than</td>
+            <td>&amp;gt;</td>
+            <td>&gt;</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Ampersand</td>
+            <td>&amp;amp;</td>
+            <td>&amp;</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Copyright</td>
+            <td>&amp;copy;</td>
+            <td>&copy;</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Registered Trademark</td>
+            <td>&amp;reg;</td>
+            <td>&reg;</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Non-breaking Space</td>
+            <td>&amp;nbsp;</td>
+            <td>Space</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Euro</td>
+            <td>&amp;euro;</td>
+            <td>&euro;</td>
+        </tr>
+    </table>
+</section>
+
+<footer>
+    <p>&copy; 2026 All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>
